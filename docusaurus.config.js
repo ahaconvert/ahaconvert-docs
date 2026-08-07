@@ -69,25 +69,25 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'My Site',
+        title: 'AhaConvert',
         logo: {
-          alt: 'My Site Logo',
+          alt: 'AhaConvert Logo',
           src: 'img/logo.svg',
         },
-        items: [
-          {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
-            position: 'left',
-            label: 'Tutorial',
-          },
-          {to: '/blog', label: 'Blog', position: 'left'},
-          {
-            href: 'https://github.com/facebook/docusaurus',
-            label: 'GitHub',
-            position: 'right',
-          },
-        ],
+       items: [
+  {
+    type: 'docSidebar',
+    sidebarId: 'tutorialSidebar',
+    position: 'left',
+    label: 'Docs',
+  },
+
+  {
+    href: 'https://github.com/ahaconvert/ahaconvert-docs',
+    label: 'GitHub',
+    position: 'right',
+  },
+],
       },
       footer: {
         style: 'dark',
@@ -121,11 +121,7 @@ const config = {
           {
             title: 'More',
             items: [
-              {
-                label: 'Blog',
-                to: '/blog',
-              },
-              {
+                          {
                 label: 'GitHub',
                 href: 'https://github.com/facebook/docusaurus',
               },
